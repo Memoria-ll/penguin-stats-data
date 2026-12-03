@@ -2,7 +2,7 @@
   {
     "stageType": "act56side",
     "count": 8,
-    "examples": "act56side_01, act56side_06, act56side_05, act56side_04, act56side_03",
+    "examples": "act56side_08, act56side_05, act56side_02, act56side_01, act56side_03",
     "avgConfidence": "1.000",
     "allStageIds": [
       "act56side_01",
